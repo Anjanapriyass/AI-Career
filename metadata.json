@@ -1,0 +1,7 @@
+{
+  "name": "PathFinder AI: Career Guidance System",
+  "description": "An advanced AI-powered career navigation system using Gemini to provide personalized career recommendations, dynamic aptitude quizzes, resume analysis, and interactive learning roadmaps.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
